@@ -27,36 +27,6 @@ Obrera, y sus [términos](https://www.coopehogar.coop/informacion/terminos-y-con
 prohíben reproducirlos sin autorización. Usalo para tus propias consultas, no
 para copiar o republicar el catálogo.
 
-## Instalación
-
-### Codex y Devin
-
-```bash
-git clone https://github.com/matichewer/coopehogar-skill.git ~/.agents/skills/coopehogar
-```
-
-### Claude Code
-
-```bash
-git clone https://github.com/matichewer/coopehogar-skill.git ~/.claude/skills/coopehogar
-```
-
-Para actualizarla, corré `git pull` en esa carpeta.
-
-### Claude en la web
-
-1. En este repo, elegí Code > Download ZIP. Descomprimilo, renombrá la carpeta a
-   `coopehogar` y volvé a comprimirla: Claude pide que se llame igual que la skill.
-2. En Settings > Capabilities, activá la ejecución de código y "Allow network
-   egress", y agregá `*.coopehogar.coop` a los dominios permitidos.
-3. En Plugins, agregá la skill subiendo el ZIP.
-
-### Otros chats web
-
-Sirve si el chat acepta skills y su entorno de código puede conectarse a
-`api.coopehogar.coop` y `www.coopehogar.coop`. Con pasarle el link a este repo
-no alcanza si no tiene esa conexión.
-
 ## Uso sin IA
 
 ```bash
