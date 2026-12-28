@@ -53,8 +53,23 @@ Ejemplo: `listar 1730 --marca samsung --marca bgh --max 2000000 --orden precio`
 4. Si un dato visual importa y no está en la ficha, como hacia dónde abre la
    puerta, mirá las fotos: `curl -s -o /tmp/foto.jpg URL`. Aclará que lo
    sacaste de la foto.
-5. Si va a pagar en cuotas, revisá `promos BANCO --condiciones`.
-6. Respondé con el precio que corresponda, el link y la fecha de la consulta.
+5. Para las cuotas de los finalistas, revisá con `promos BANCO --condiciones`
+   qué tarjeta exige cada una. Usá una sola palabra del banco: `promos chubut`.
+
+## Qué incluir siempre en la respuesta
+
+Aunque no lo pidan:
+
+- **Fecha y hora** de la consulta
+- De cada producto: **precio** que corresponda, **stock** y **link**
+- **Vencimiento de la promo**. Si es una rebaja sin fecha, decilo
+- **Cuotas sin interés** de los finalistas: cantidad, valor y con qué banco y
+  tarjeta
+- **Qué excluiste y por qué**, si el producto apareció en los resultados pero no
+  corresponde a lo pedido, como una exhibidora al buscar heladeras
+- **Qué no pudiste confirmar**, como un dato que falta en la ficha
+
+Si son muchos productos, usá una tabla y dejá las cuotas para los finalistas.
 
 ## Cómo leer los datos
 
@@ -68,7 +83,9 @@ Ejemplo: `listar 1730 --marca samsung --marca bgh --max 2000000 --orden precio`
   `relacionados` el vencimiento nunca figura: está en `detalle`
 - **Cuotas**: las del producto dicen solo el banco, pero pueden valer para una
   tarjeta puntual. Con Credicoop, por ejemplo, las 18 eran solo para Cabal, y
-  Visa y Mastercard tenían 12 (27/12/2026). Eso está en `promos`
+  Visa y Mastercard tenían 12 (27/12/2026). Eso está en `promos`. Además, son
+  solo las destacadas: puede haber otros bancos en `promos`, pero si dice
+  "seleccionados" no asegures que el producto entra
 - **Capacidad y medidas**: son texto libre ("386 neto / 407 bruto"). Compará
   neto con neto
 - **Stock**: es el que informa la web, no el de una sucursal
